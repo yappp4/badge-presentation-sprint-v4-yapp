@@ -1,8 +1,8 @@
 # FIRST NOTE: Badge Presentation Sprint — v4 "Detail Passport"
 
-[![FIRST NOTE](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/yappp4/badge-presentation-sprint-v4-yapp.svg)](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
-[![Rank](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/yappp4/badge-presentation-sprint-v4-yapp/rank.svg)](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
-[![Reward](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/yappp4/badge-presentation-sprint-v4-yapp/reward.svg)](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
+[![FIRST NOTE](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52.svg)](https://make.fun/bounty/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
+[![Rank](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/yappp4/badge-presentation-sprint-v4-yapp/rank.svg)](https://make.fun/bounty/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
+[![Reward](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/yappp4/badge-presentation-sprint-v4-yapp/reward.svg)](https://make.fun/bounty/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
 
 Entry for the [FIRST NOTE: Badge Presentation Sprint](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
 bounty on make.fun. The program draws one 1024×1024 PNG of the FIRST NOTE
